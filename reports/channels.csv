@@ -1,0 +1,4 @@
+group,records,subscribed,rate,ci95
+cellular,29285,4369,14.92,"[14.52, 15.33]"
+telephone,2906,390,13.42,"[12.23, 14.71]"
+unknown,13020,530,4.07,"[3.74, 4.42]"

@@ -1,0 +1,131 @@
+{
+  "source": "UCI Bank Marketing, bank-full.csv",
+  "source_url": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+  "doi": "10.24432/C5K306",
+  "license": "CC BY 4.0",
+  "sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
+  "records": 45211,
+  "subscribed": 5289,
+  "rate": 11.7,
+  "channels": [
+    {
+      "group": "cellular",
+      "records": 29285,
+      "subscribed": 4369,
+      "rate": 14.92,
+      "ci95": [
+        14.52,
+        15.33
+      ]
+    },
+    {
+      "group": "telephone",
+      "records": 2906,
+      "subscribed": 390,
+      "rate": 13.42,
+      "ci95": [
+        12.23,
+        14.71
+      ]
+    },
+    {
+      "group": "unknown",
+      "records": 13020,
+      "subscribed": 530,
+      "rate": 4.07,
+      "ci95": [
+        3.74,
+        4.42
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "group": "1",
+      "records": 17544,
+      "subscribed": 2561,
+      "rate": 14.6,
+      "ci95": [
+        14.08,
+        15.13
+      ]
+    },
+    {
+      "group": "2",
+      "records": 12505,
+      "subscribed": 1401,
+      "rate": 11.2,
+      "ci95": [
+        10.66,
+        11.77
+      ]
+    },
+    {
+      "group": "3",
+      "records": 5521,
+      "subscribed": 618,
+      "rate": 11.19,
+      "ci95": [
+        10.39,
+        12.05
+      ]
+    },
+    {
+      "group": "4-5",
+      "records": 5286,
+      "subscribed": 456,
+      "rate": 8.63,
+      "ci95": [
+        7.9,
+        9.41
+      ]
+    },
+    {
+      "group": "6+",
+      "records": 4355,
+      "subscribed": 253,
+      "rate": 5.81,
+      "ci95": [
+        5.15,
+        6.54
+      ]
+    }
+  ],
+  "quality": {
+    "exact_duplicate_rows": 0,
+    "empty_fields": {
+      "age": 0,
+      "job": 0,
+      "marital": 0,
+      "education": 0,
+      "default": 0,
+      "balance": 0,
+      "housing": 0,
+      "loan": 0,
+      "contact": 0,
+      "day": 0,
+      "month": 0,
+      "duration": 0,
+      "campaign": 0,
+      "pdays": 0,
+      "previous": 0,
+      "poutcome": 0,
+      "y": 0
+    },
+    "unknown_fields": {
+      "job": 288,
+      "education": 1857,
+      "contact": 13020,
+      "poutcome": 36959
+    }
+  },
+  "limitations": [
+    "Estudo descritivo observacional; não estima efeito causal.",
+    "Dados históricos de um banco português; não representam campanhas atuais no Brasil.",
+    "Canal unknown foi mantido como categoria explícita.",
+    "As contagens representam registros da base, não clientes únicos verificados.",
+    "A duração da ligação é conhecida após o contato e não deve ser usada como preditor pré-contato.",
+    "Sem custos, receita ou teste controlado: não é possível calcular ROI ou recomendar um canal como vencedor.",
+    "Intervalos de Wilson são referências descritivas sob suposição binomial; não corrigem dependência entre registros, seleção ou comparações múltiplas."
+  ]
+}
